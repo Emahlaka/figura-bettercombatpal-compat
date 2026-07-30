@@ -1,0 +1,12 @@
+{
+	"required": true,
+	"package": "com.sappyeddie.bctof.client.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"WeaponTransformCaptureMixin",
+		"FiguraPivotWeaponMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

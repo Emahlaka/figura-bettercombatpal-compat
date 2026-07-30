@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "figura-bettercombatpal-compat",
+	"version": "${version}",
+	"name": "Figura BetterCombat Compat",
+	"description": "Fixes BetterCombat weapon swing rotation not showing up on Figura avatars' item pivots.",
+	"authors": [
+		"SappyEddie"
+	],
+	"contact": {
+
+	},
+	"license": "MIT License",
+	"icon": "assets/figura-bettercombatpal-compat/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"com.sappyeddie.bctof.FiguraBetterCombatPALCompat"
+		],
+		"client": [
+			"com.sappyeddie.bctof.client.FiguraBetterCombatPALCompatClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "figura-bettercombatpal-compat.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*",
+		"figura": ">=0.1.6",
+		"playeranimator": ">=2.0.4"
+	}
+}
